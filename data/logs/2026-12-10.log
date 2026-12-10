@@ -1,15 +1,21 @@
 # Registro 2026-12-10
 
-Inicio 2026-12-10 01:18 (America/Bogota)
-Fuentes: 140 · con errores: 5 · titulares: 6325
-Recientes: 4829 (más viejas de 36 h: 1496)
-Noticias tras filtros: 2417 (de medios aprobados: 1634)
+Inicio 2026-12-10 04:56 (America/Bogota)
+Fuentes: 140 · con errores: 5 · titulares: 6303
+Recientes: 4756 (más viejas de 36 h: 1547)
+Noticias tras filtros: 2418 (de medios aprobados: 1618)
 Videos: 40 candidatos de 35 canales (0 canales sin respuesta)
-Gemini lote 1 OK (modelo gemini-3.5-flash)
-Ver más: hoy 40, mundo 40, deportes 40, local 40, fe 12, ocio 40, historia 12, ia 24
-Para el alma: 3 temas (cristianismo, estoicismo, meditacion)
+Gemini gemini-3.5-flash: sin respuesta útil (HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+Modelos Flash disponibles: gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash, gemini-2.5-flash, gemini-omni-1.2-flash, gemini-omni-1.1-flash, gemini-3-flash-preview
+Gemini gemini-3.8-flash: sin respuesta útil (HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+Gemini gemini-3.7-flash: sin respuesta útil (HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+Gemini gemini-3.6-flash: sin respuesta útil (HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.)
+Gemini gemini-2.5-flash: modelo no disponible (HTTP 404)
+Gemini no disponible (ningún modelo Flash respondió (gemini-3.5-flash, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-2.5-flash)); se usa el modo de respaldo
+Ver más: hoy 40, mundo 40, local 40, ia 24, deportes 40, ocio 38, historia 12, fe 12
+Para el alma: se reutilizan los temas de hoy (sin llamar a Gemini)
 Cine: 38 películas leídas de Cinemark Colombia
-Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' · modo IA · llamadas a Gemini: 3
+Página: 255 KB (+ 212 KB de 'Ver más') · 41 destacadas + 246 en 'Ver más' · modo respaldo (sin IA) · llamadas a Gemini: 9
 
 ## Fuentes con problemas
 - ESPN NBA: HTTP 202
@@ -19,48 +25,36 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - The Guardian: HTTP 403
 
 ## Descartadas (nacional, internacional y ocio)
-### baja_importancia (2025)
-- Clarin.com | Terremoto político en Alemania: la llegada de la ultraderecha al poder en Sajonia-Anhalt desata una fuerte cri | prefiltro 7/10
-- Telemetro | Madres a prueba de terremoto, testimonios de valor tras dos meses del sismo | prefiltro 7/10
-- El Espectador | EE. UU. impone nuevas sanciones sobre el cartel mexicano Jalisco Nueva Generación | prefiltro 7/10
-- El Universal | Embajador Johnson celebra sanciones contra personas vinculadas al CJNG; "estamos golpeando donde más les duele | prefiltro 7/10
-- DW.com | Ataques, cierres y despidos: la crisis industrial que cambia la vida de la ciudad ucraniana de Krivói Rog | prefiltro 7/10
-- Infobae | La bolsa de São Paulo sube un 0,23 % a la espera de la decisión sobre la tasa de interés | prefiltro 7/10
-- wapa.tv | Avanzan acuerdos para garantizar suplido de gas natural tras alza en gastos por diésel | prefiltro 7/10
-- Goal.com | «¡Debemos estar preparados para el ritmo y la intensidad física de la Premier League!»: Ruben Amorim advierte  | prefiltro 7/10
-- ESPN Colombia | Champions League 2026-2027: los equipos clasificados a octavos de final | prefiltro 7/10
-- DW Español | Parlamento de Israel votará el jueves sobre el gobierno de Eisenkot | prefiltro 6/10
-- France 24 | EE. UU.: fracasa una votación clave en el Senado para evitar un cierre de gobierno | prefiltro 6/10
-- France 24 | Máxima tensión política en Israel antes del voto de confianza a Eisenkot | prefiltro 6/10
-- France 24 | Directo a... Chile y Kast ordena revocación de 232 pensiones de gracia | prefiltro 6/10
-- France 24 | Decenas de familias evacuadas en Ecuador tras el desbordamiento de ríos | prefiltro 6/10
-- El País Internacional | Línea dura en defensa y control sobre los colonos violentos, objetivos del nuevo Gobierno de Eisenkot | prefiltro 6/10
-- El País Internacional | China aplica técnicas de la industria automovilística para fabricar drones militares en 15 minutos | prefiltro 6/10
-- El País Internacional | Kim Jong-un recurre a donaciones de los norcoreanos a través de una aplicación de teléfono para financiar su f | prefiltro 6/10
-- El País América | Cuba obliga por decreto a los ciudadanos a pagar por la recolección de la basura | prefiltro 6/10
+### baja_importancia (3014)
+- El País Internacional | Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt | prefiltro 6/10
+- El País Internacional | BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania | prefiltro 6/10
+- El País Internacional | Kaliningrado, la fortaleza rusa en el centro de la trama de Putin contra Europa | prefiltro 6/10
+- El País América | Amazon debe responder por el caos en nuestras calles | prefiltro 6/10
+- El País América | Viaje al centro del sonido: así se produce en el sur de Inglaterra el mejor altavoz del mundo | prefiltro 6/10
+- El País América | Luli Pampín, de militar en el Ejército español a reina de YouTube: la historia de la mujer que ha conquistado  | prefiltro 6/10
+- El País América | Voy a ver ‘La bola negra’ y conozco a mi tía abuela | prefiltro 6/10
+- El País América | Elecciones, metáforas y paradojas | prefiltro 6/10
+- La Vanguardia | El Barça da marcha atrás y no cederá el Camp Nou a Dani Alves para su reaparición pública | prefiltro 6/10
+- El País Economía | El gasóleo encadena su décima semana de bajada de precio, pero sigue por encima de la gasolina | prefiltro 6/10
 - El País Economía | La presión sobre la Fed, un camino a ninguna parte | prefiltro 6/10
-- El País Economía | Los españoles recuperan el apetito por las letras y piden 30.000 millones en 2026 | prefiltro 6/10
-- Europa Press | Rubio espera "recalibrar" las relaciones con España y asegura que EEUU "nunca ha dicho a quién votar" | prefiltro 6/10
-- Europa Press | Mueren seis personas en un ataque achacado a Arabia Saudí contra una central eléctrica en la capital de Yemen | prefiltro 6/10
+- El País Economía | ¿Me pueden subir el precio del seguro por sorpresa? No, primero deben avisarte, aclara un tribunal | prefiltro 6/10
+- Europa Press | La Policía de Países Bajos investiga un posible sabotaje tras el incendio en un gasoducto en el puerto de Róte | prefiltro 6/10
+- Europa Press | Al menos una niña muerta y 33 heridos por la explosión de un dron ruso en un centro comercial en Chernígov (Uc | prefiltro 6/10
 - Noticias ONU | «Me vi reflejado en esa niña»: Matt Damon se suma al impulso de la ONU para el acceso universal al agua | prefiltro 6/10
 - OPS/PAHO | PAHO warns dengue risk persists despite decline in cases, urges preparedness for potential El Niño impacts | prefiltro 6/10
-- Investing.com | China enfrenta la mayor caída de demanda de petróleo ante guerra con Irán | prefiltro 6/10
 - Expansión Mercados | Warsh supera la prueba de independencia, ahora afronta la de la pericia | prefiltro 6/10
-- Expansión Mercados | La Fed planta cara a las presiones de Trump y vuelve a elevar los tipos hasta el 4,25% | prefiltro 6/10
 - Expansión Mercados | Cuatro oportunidades para invertir en 2027 y tres riesgos | prefiltro 6/10
 - Expansión Mercados | Euríbor hoy, 9 de diciembre: El Euríbor se cae del 3,3% y alivia parcialmente a los hipotecados | prefiltro 6/10
 - Expansión Mercados | BME y el Banco Europeo de Inversiones se alían para incentivar las salidas a Bolsa | prefiltro 6/10
 - Bloomberg Línea | Acuerdo sobre el oro venezolano en Londres no resuelve la disputa legal por las 31 toneladas | prefiltro 6/10
 - Bloomberg Línea | Crisis de Nvidia está lejos de terminar: JPMorgan anticipa meses de presión y matiza paralelo con Enron | prefiltro 6/10
-- Xataka | Lidl tiene, desde el viernes 11 por 3,99 euros, un accesorio imprescindible para controlar la humedad de casa  | prefiltro 6/10
-- El Tiempo | 'El terrorismo no nos va a intimidar': Dilian Francisca Toro cierra filas con el presidente Abelardo De La Esp | prefiltro 6/10
-- El Colombiano | Con un tigre pintado y dando la bienvenida a la patria milagro: avión presidencial fue modificado al estilo De | prefiltro 6/10
+- Xataka | La mayoría de e-bikes plegables pecan de poca batería, pero este modelo alcanza los 140 km | prefiltro 6/10
+- Xataka | Europa se ha asomado esta semana a un "apagón". La pregunta es si debemos culpar a las nucleares o a las renov | prefiltro 6/10
 - El Tiempo Economía | Petrolera Parex Resources debuta en la Bolsa de Valores de Colombia con el tradicional campanazo | prefiltro 6/10
 - El Tiempo Mundo | Voceros de Rusia y Estados Unidos tuvieron llamada y hablaron de negociaciones de paz con Ucrania: Zelenski af | prefiltro 6/10
 - El Nuevo Siglo | Colombia y Estados Unidos fortalecen cooperación contra el narcotráfico desde Washington | prefiltro 6/10
 - El Tiempo Deportes | Las causas del fracaso y la nueva eliminación de Millonarios: sin final de Liga y sin torneo internacional | prefiltro 6/10
 - El Tiempo Deportes | ‘Nos metieron la mano’: Tulio Gómez estalla por el arbitraje y los audios del VAR tras la expulsión de Tomás Á | prefiltro 6/10
-- El Espectador | Sobre el alumbrado navideño en Cali | prefiltro 6/10
 - El Espectador | Más razones de los resultados de las elecciones en España | prefiltro 6/10
 - Semana | “El terrorismo es enemigo de la libertad y la democracia”: María Corina Machado se solidariza con De La Esprie | prefiltro 6/10
 - Semana | Carlos Antonio Vélez opinó sobre el paso de Santa Fe a la final de la Liga BetPlay: hizo análisis | prefiltro 6/10
@@ -69,38 +63,33 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - Semana | Fechas para la final de la Liga Betplay: domingo - miércoles por pedido directo de Conmebol | prefiltro 6/10
 - Semana | Tabla de la Liga Betplay tras Santa Fe vs. Bucaramanga y empate de Nacional: final confirmada | prefiltro 6/10
 - Semana | Nuevo temblor en Colombia superó los 4.0 de magnitud y sacudió a todo el Chocó | prefiltro 6/10
+- Portafolio | Procuraduría pone bajo la lupa los títulos académicos de todos los funcionarios y contratistas del Estado | prefiltro 6/10
+- Semana | FCF cumple su palabra: le entrega millonaria cifra a la Alcaldía de Cali tras el terremoto | prefiltro 6/10
 - Semana | Defensora del Pueblo confirma que tres personas murieron por ataque con drones en El Tarra | prefiltro 6/10
 - Semana | Ataque con dron en el casco urbano de El Tarra, en Norte de Santander, deja varias personas heridas | prefiltro 6/10
-- Valora Analitik | Primicia | DANE aclara que colombianos que ganan el mínimo no se desplomaron a la mitad en 2025: esta es la ci | prefiltro 6/10
-- Semana | Corrupción en la UNGRD: Fiscalía acusó a mano derecha del expresidente Gustavo Petro | prefiltro 6/10
-- Infobae Colombia | Abelardo de la Espriella anunció ayuda para El Tarra tras ataque con drones y prometió reconstruir viviendas a | prefiltro 6/10
+- Infobae Colombia | Salud pública en Colombia: 34 indicadores están en nivel crítico y persisten fuertes brechas regionales | prefiltro 6/10
 - Infobae Colombia | Santa Fe y Atlético Bucaramanga disputarán la estrella de Navidad en el 2026: revancha del 2024 entre Leones y | prefiltro 6/10
 - Infobae Colombia | Carlos Fernando Galán, alcalde de Bogotá, firmó acuerdo que permitirá denunciar carros mal parqueados con foto | prefiltro 6/10
-- Infobae Colombia | Golpe a las disidencias de ‘Iván Mordisco’: se incautaron 515 kilos de cocaína en un laboratorio en Guaviare | prefiltro 6/10
 - Infobae Colombia | Fedegán evitó un proceso por desacato luego de entregar documentos exigidos por el Ministerio de Agricultura:  | prefiltro 6/10
 - Infobae Colombia | Boyacá y Santander se suman a Bogotá con restricciones al uso de celulares y dispositivos móviles durante la j | prefiltro 6/10
 - El Nuevo Siglo | Dólar en Colombia cerró en $3.486,37 hoy 9 de diciembre | prefiltro 6/10
 - Infobae Colombia | Alcalde de Pasto se pronunció sobre el atentado dirigido al presidente Abelardo de la Espriella: “Está en aler | prefiltro 6/10
 - Infobae Colombia | Captura de la exfiscal Angélica Monsalve desató reacciones políticas divididas: Petro denunció persecución mie | prefiltro 6/10
 - Infobae Colombia | El oro colombiano dispara sus exportaciones y podría superar los USD 8.000 millones en 2026: estas son las raz | prefiltro 6/10
-- Infobae Colombia | Bogotá anunció más de 2.500 vacantes y dos ferias de empleo para el jueves 10 de diciembre: perfiles, horarios | prefiltro 6/10
 - Infobae Colombia | Megacárceles en Bogotá: aprueban proyecto para construir más centros penitenciarios ante el hacinamiento | prefiltro 6/10
-- Infobae Colombia | Johan Carbonero tendría truncada su vinculación a Atlético Paranaense por una deuda de Racing de Argentina con | prefiltro 6/10
-- Infobae Colombia | Corte Suprema anuló el cierre de investigación contra exsenador José Vicente, del Centro Democrático: de qué l | prefiltro 6/10
+- Infobae Colombia | Habló la hija de Gustavo Aponte, el empresario asesinado a la salida del Bodytech en el norte de Bogotá y que  | prefiltro 6/10
 - La Silla Vacía | De la Espriella cede ante impuestos impopulares y deja el rescate fiscal cojo | prefiltro 6/10
 - La Silla Vacía | Comprar con propósito: la estrategia más inteligente para reconstruir y crecer | prefiltro 6/10
 - Caracol Radio | Confirman que alias ‘Macho Viejo’ se escapó herido del bombardeo en Valdivia, Antioquia | prefiltro 6/10
 - Caracol Radio | Reclasificación y cupos a copas Conmebol 2027 con la victoria de Santa Fe y empate del Once Caldas | prefiltro 6/10
 - Caracol Radio | Tribunal Superior de Bucaramanga confirma condena contra Fernando Martínez, conocido como ‘Palermo’ | prefiltro 6/10
 - Caracol Radio | Tenderos en Santa Marta piden régimen tributario especial en medio del trámite de la Ley de Rescate | prefiltro 6/10
-- Caracol Radio | La Defensoría advirtió que el atentado contra De La Espriella es un ataque a la institucionalidad | prefiltro 6/10
 - Caracol Radio | Nueva ley protege a víctimas de suplantación: frena cobro de deudas si cumplen estos requisitos | prefiltro 6/10
-- Caracol Radio | Más de 50 prófugos internacionales han sido capturados en Cali por la Interpol | prefiltro 6/10
-- Caracol Radio | Exgobernador Rafael Martínez calificó de “montaje” proceso contra Caicedo tras fallo de la Corte | prefiltro 6/10
 - La República | De ahorrar, mejor ni hablemos | prefiltro 6/10
+- La Vanguardia | Nvidia recorta el salario de Jensen Huang a un dólar y le retira todo incentivo adicional hasta el 2028 | prefiltro 6/10
 - La República | Grupo Argos, ISA y Cibest, las acciones más valorizadas en la bolsa local durante la jornada | prefiltro 6/10
-- La República | Contraloría anuncia devolución de $40.000 millones y alerta por déficit en pensiones | prefiltro 6/10
 - La República | Inflación mexicana alcanzó 3,88% en noviembre por servicios, frutas y verduras | prefiltro 6/10
+- Valora Analitik | Real Cartagena regresa a primera división tras 14 años de la mano de una nueva generación de empresarios | prefiltro 6/10
 - Valora Analitik | Aumento del canon de arriendo en Colombia en 2027 no se aplica desde enero: Esto debe tenerse en cuenta | prefiltro 6/10
 - Valora Analitik | Premercado | Bolsas mixtas mientras esperan decisión de tasas de la FED: informe financiero de Nvidia en la ag | prefiltro 6/10
 - Valora Analitik | Inflación en Colombia estaría lejos de su pico: Fenómeno de El Niño empujará con fuerza | prefiltro 6/10
@@ -109,82 +98,98 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - Asuntos Legales | Presidencia condenó ataques hacia integrantes de la Fuerza Pública en La Guajira y Cesar | prefiltro 6/10
 - El Colombiano | “Me quieren matar”: De la Espriella habla de supuesto plan para atentar contra su vida y señala quién estaría  | prefiltro 6/10
 - El Colombiano | De la Espriella denuncia atentado en su contra durante visita a Pasto: una mujer murió y otra persona está gra | prefiltro 6/10
-- El Colombiano | En video | Brujería y crímenes en Colombia, los expedientes que explora el episodio final de Revelaciones del  | prefiltro 6/10
-- El Colombiano | Uribe rechazó proyecto para mantener millonaria nómina de la Contraloría: esto respondió Laverde | prefiltro 6/10
+- El Colombiano | Senadora Hurtado confirma el retiro del artículo que eliminaba el descuento del 50% del SOAT para motos | prefiltro 6/10
+- El Colombiano | Gobierno De la Espriella y transportadores acuerdan revisar la fórmula del precio del diésel: Alza se aplaza | prefiltro 6/10
 - El Colombiano | Gobierno subirá 12,1% la plata que gira a las EPS por cada afiliado, ¿alcanza para tapar el hueco del sistema  | prefiltro 6/10
 - El Colombiano Negocios | ¿Negocio privado con las deudas de los colombianos a la Dian? | prefiltro 6/10
-- El Colombiano Negocios | ¿En cuánto cerrará el dólar en 2026? La Ley de Rescate Fiscal y la Fed definen la recta final | prefiltro 6/10
-- La Vanguardia | La ONU considera que el expresidente Rafael Correa no tuvo un juicio justo en Ecuador | prefiltro 6/10
-- La Kalle | Alivio para deudores: bancos suspenden cobros y borran reportes de DataCrédito por nueva ley | prefiltro 6/10
+- El Colombiano Negocios | Mercar cada vez es más caro en Colombia: precios de los alimentos suben a su nivel más alto desde 2023 | prefiltro 6/10
 - Cambio | Del púlpito a la dirección del SENA: la demanda que pide sacar a fray Ricardo Torres por ser sacerdote | prefiltro 6/10
-- El Pilón | Consejo de Estado le cierra otra puerta al Hospital Eduardo Arredondo y ratifica la condena de $1.300 millones | prefiltro 6/10
-- RTA Noticias | Carbón Colombiano A Israel: Fallo, Cifras Y Origen | prefiltro 6/10
-- Agencia Cubana de Noticias, ACN | Analizó Consejo de Estado cuatro proyectos de ley en Cuba | prefiltro 6/10
-- PressDigital | Calvo defiende un liderazgo "mucho más coral" en el PSOE tras Pedro Sánchez: "Nos apoyan ocho millones de espa | prefiltro 6/10
 - Demócrata | Consejo de Ministros: un nombramiento, tres reales decretos y una impugnación ante el Tribunal Constitucional | prefiltro 6/10
 - HSB Noticias | Wadith Manzur a punto de ser condenado a ‘muerte política” | prefiltro 6/10
-- La FM | 🔴EN VIVO Temblor en Colombia hoy 9 de diciembre: epicentro y magnitud | prefiltro 6/10
 - El Nuevo Dia (Colombia) | Fuerte sismo en el mundo: muy cerca a Colombia | prefiltro 6/10
 - Crunchyroll Noticias | Sonic the Hedgehog 4 estrena tráiler | prefiltro 6/10
 - Crunchyroll Noticias | SHIROBAKO tendrá película live-action en 2027 | prefiltro 6/10
-- Crunchyroll Noticias | El DLC Genesis Maidens para Echoes of Aincrad: Sword Art Online ya tiene fecha de estreno | prefiltro 6/10
 - Crunchyroll Noticias | Magic Knight Rayearth revela fecha de estreno para su parte 2, ilustración y ending especial de su episodio 10 | prefiltro 6/10
+- Crunchyroll Noticias | Are You a Landmine, Chihara-san? estrena tráiler y revela información sobre seiyuus, opening y ending | prefiltro 6/10
+- Crunchyroll Noticias | Golden Kamuy confirma el estreno en cines y un especial televisivo para el arco del "Tren Desbocado" | prefiltro 6/10
 - Crunchyroll Noticias | [España] Todas las novedades anunciadas en el 32 Manga Barcelona | prefiltro 6/10
+- La FM | Liga Betplay, cuadrangular A última fecha: equipo clasificado a la final al término del primer tiempo | prefiltro 6/10
 - AS Colombia | Santa Fe vs. Bucaramanga: se repite la final de aquel junio de 2024 | prefiltro 6/10
 - Futbolred | FCF entregó más de $3.571 millones a damnificados por terremoto en el Valle | prefiltro 6/10
 - Federación Colombiana de Fútbol | ¡Hoy juega Colombia! | prefiltro 6/10
-- ELHERALDO.CO | La FCF dona un millón de dólares para atender a los damnificados del terremoto en Cali | prefiltro 6/10
+- Red Bull Batalla (YouTube) | 5 VIDAS: PROBLEMAS vs REVERSE vs GHETTO vs TIRPA vs BIG SOTO | Red Bull Batalla | prefiltro 6/10
 - Urban Roosters / FMS (YouTube) | LANCER y su filosofía en la FWC #freestyleworldcup | prefiltro 6/10
 - Urban Roosters / FMS (YouTube) | REPUBLICA DOMINCANA opina de su batalla vs ARGENTINA #freestyleworldcup | prefiltro 6/10
-- Urban Roosters / FMS (YouTube) | SÍ SEÑOOOR 😍🇲🇽 La selecciones ya están en Monterrey | prefiltro 6/10
-- Urban Roosters / FMS (YouTube) | MÉXICO vs VENEZUELA | Desde el banquillo |#FreestyleWorldCup - Fase de Grupos Venezuela | prefiltro 6/10
-- Urban Roosters / FMS (YouTube) | ¡Asi reaccionaban desde el banquillo a este momento de Chang haciendo explotar Caracas! 🔥 | prefiltro 6/10
 - Urban Roosters / FMS (YouTube) | Freestyle World Cup - El comienzo de todo | Vlog ft CAT | Urban Roosters | prefiltro 6/10
-- Mundo Freestyle | Freestyle World Cup 2026 – Jornada 3: horario, enfrentamientos, tabla y streaming | prefiltro 6/10
-- MiMorelia.com | ¡Hoy hay freestyle en Morelia! Rapder, campeón mundial, estará en las batallas de San Francisco | prefiltro 6/10
+- RedGol | La Final Nacional de Red Bull Batalla será en Coquimbo | prefiltro 6/10
+- The History Blog | Unique Roman glass with Egyptian Blue pigment found in Portugal | prefiltro 6/10
 - Ámbito Jurídico | Corte Suprema explica cómo acreditar interversión del título en procesos de pertenencia | prefiltro 6/10
+- Ámbito Jurídico | CARF advierte que el ajuste fiscal es insuficiente | prefiltro 6/10
+- La Opinión | Embalse Cínera, PTAR y vías estratégicas: los proyectos que Norte de Santander pide incluir en el Plan Plurian | prefiltro 6/10
+- La Opinión | Pacientes de Nueva EPS en Norte de Santander mueren por falta de medicamentos: sindicato de la salud | prefiltro 6/10
+- La Opinión | Día de Velitas terminó en llamas en Tibú: quemaron una casa donde ocurrió un homicidio | prefiltro 6/10
+- El Nuevo Siglo | Defensoría alerta aumento de gobernanza territorial criminal | prefiltro 6/10
 - El Nuevo Siglo | Congreso debatirá proyectos clave sobre salud, agricultura y elecciones | prefiltro 6/10
 - El Nuevo Siglo | Alud de decisiones judiciales que cerca al petrismo en estos cuatro meses | prefiltro 6/10
-- Cambio | La alerta de la Defensoría por nuevas formas de violencia contra líderes sociales | prefiltro 6/10
+- Cambio | La tributaria de De la Espriella será insuficiente para estabilizar las cuentas públicas, advierte el Comité d | prefiltro 6/10
+- Cambio | De La Espriella ordena reforzar la seguridad en Cesar tras ataque contra militares | prefiltro 6/10
 - Cambio | Policía desmantela red de narcotráfico, sicariato y corrupción en el centro de Cali | prefiltro 6/10
 - Win Sports | Así fue el camino de Santa Fe y Bucaramanga para llegar a una nueva final | prefiltro 6/10
 - Win Sports | Mbappé supera a Messi y marca un hito en la Champions League | prefiltro 6/10
 - Banco de la República | Recuadro 4. Un ecosistema cada vez más conectado: interconexión del sistema financiero colombiano con las fint | prefiltro 6/10
-- ABC España | Muñoz Machado, ocho años al frente de la RAE: misión cumplida | prefiltro 6/10
-- ABC España | El Gobierno maniobra para borrar un agujero de cerca de mil millones de las cuentas de RTVE | prefiltro 6/10
-- ABC España | CSI Éfeso: ¿quién asesinó a la hermana de Cleopatra? | prefiltro 6/10
+- ABC España | Thomas Markle, trasladado a California para ser juzgado | prefiltro 6/10
+- ABC España | Ryanair amplía su presencia en España y lanza una advertencia a Feijóo para que no suba las tasas aeroportuari | prefiltro 6/10
+- ABC España | Una secretaria desvía más de 300.000 euros de un taller de Valencia para amueblarse la casa | prefiltro 6/10
+- ABC España | La UE cierra el marco legal del euro digital, que estará operativo en 2029 | prefiltro 6/10
+- ABC España | Miguel Ángel Revilla, preocupado por el futuro del PSOE: «No ha dejado hueco para alternativas» | prefiltro 6/10
+- ABC España | La UE prepara represalias comerciales para proteger los suministros críticos y reducir su dependencia de China | prefiltro 6/10
 - ABC España | La quinta plaza de la próxima Champions, en manos de Getafe, Celta y Real Sociedad | prefiltro 6/10
-- ABC España | Comprar o donar una vivienda antes de fin de año sale a cuenta para evitar el mordisco de Hacienda | prefiltro 6/10
-- La Vanguardia | La celebración del décimo título mundial de Marc Márquez se aplaza al Gran Premio de Catalunya del 2027 | prefiltro 6/10
+- ABC España | La dulce Navidad de Mariah Carey: nueva victoria judicial con 'All I want for Christmas is you' | prefiltro 6/10
+- La Vanguardia | La UE da luz verde al euro digital y allana el camino para que entre en vigor en el 2029 | prefiltro 6/10
+- La Vanguardia | Banca March impulsa su expansión internacional desde Luxemburgo y abre oficina en Portugal | prefiltro 6/10
 - La Vanguardia | Ucrania es una guerra europea | prefiltro 6/10
-- La Vanguardia | El Supremo de EE.UU. se muestra dividido sobre las deportaciones a terceros países sin garantías judiciales | prefiltro 6/10
-- La Vanguardia | Escrivá pide un acuerdo global sobre la IA aunque recuerda que es solo software | prefiltro 6/10
+- La Vanguardia | Putin hablará de guerra, paz y pensiones en su maratón televisivo anual | prefiltro 6/10
 - La Vanguardia | Siete bicicletas eléctricas en oferta para regalar en Navidad: qué ganas y a qué renuncias frente a Fiido y Ro | prefiltro 6/10
-- La Vanguardia | El mundo del ajedrez arropa a Pepe Cuenca tras los ataques recibidos por un presunto comentario racista sobre  | prefiltro 6/10
-- Mundo Deportivo | Carmen Machi, presentadora de los Premios Goya 2027 | prefiltro 6/10
-- Clarín | Habló el funcionario echado por un comentario racista contra el kirchnerismo: dijo que su salida estaba previs | prefiltro 6/10
-- Clarín | Gobierno de Trump retira a Colegio de Abogados de EEUU autoridad para acreditar escuelas de Derecho | prefiltro 6/10
+- La Vanguardia | Elisabeth Álvarez, la esteticista que cuida la imagen de la burguesía catalana | prefiltro 6/10
+- Clarín | El euro digital, una alternativa europea frente a Visa y Mastercard | prefiltro 6/10
+- La Nación Argentina | Hay alerta naranja y amarilla por tormentas y vientos para este jueves 10 de diciembre: las provincias afectad | prefiltro 6/10
 - La Nación Argentina | El Gobierno ofreció $9,3 billones a las universidades, pero los rectores lo rechazaron y podría haber veto de  | prefiltro 6/10
-- Al Jazeera | Porto rally to stun Liverpool in 2-1 Champions League comeback win | prefiltro 6/10
-- Hipertextual | ‘Spaceballs 2’ se burla de ‘Dune’ y ‘Avatar’ en su primer tráiler | prefiltro 6/10
-- Mundo Deportivo | Así queda la clasificación de la Champions con el Barça ya líder provisional | prefiltro 6/10
+- Mundo Deportivo | Problema solventado en el Barça: ya hay defensa fija | prefiltro 6/10
 - Mundo Deportivo | Al Barça le basta un punto para ir a 1/8: el calendario de las dos últimas jornadas | prefiltro 6/10
-- Mundo Deportivo | 'Bolt' Adeyemi se gana 'rápido' al culé | prefiltro 6/10
-- … y 1875 más
-### contenido_sexual (12)
-- BBC Mundo | ¿Cómo pudo el hombre acusado de violarme alegar que consentí mantener relaciones sexuales si yo tenía 14 años? | relaciones sexuales
-- El País América | “A mis 61 sigo llevando faldas ajustadas de terciopelo negro”: ropa ‘sexy’ por deseo propio y contra la invisi | sexy, sexy
-- El País América | Thomas Markle sale de la prisión de Florida y es trasladado a California para ser juzgado por posesión de porn | porn*, porn*
+- Mundo Deportivo | El Barça rectifica y no da el OK a Alves para comparecer en el Auditori 1899 | prefiltro 6/10
+- Mundo Deportivo | "En la Champions se cumplen las normas a rajatabla, en España no pasa eso" | prefiltro 6/10
+- Mundo Deportivo | "Quieren ir a por ti personalmente, quieren hacerte daño" | prefiltro 6/10
+- Mundo Deportivo | Anuncian la vuelta del calor a Barcelona: a partir de este día, reinará el sol y el buen tiempo | prefiltro 6/10
+- Mundo Deportivo | Iturralde manda callar a Courtois: "Solo por recordárselo" | prefiltro 6/10
+- Mundo Deportivo | La campeona de 2025 anuncia su baja: "No estoy embarazada. A quien me lo pregunte, lo bloquearé" | prefiltro 6/10
+- Mundo Deportivo | Como Tintín y Astérix, pero en bici: las aventuras de Wout van Aert dan el salto al universo de los cómics | prefiltro 6/10
+- Mundo Deportivo | Llega hoy, 10 de diciembre, a Movistar Plus la nueva miniserie española basada en hechos reales: 'thriller' po | prefiltro 6/10
+- Mundo Deportivo | España, a por la final ante Senegal | prefiltro 6/10
+- Mundo Deportivo | El discurso navideño de Florentino Pérez, en el aire: el año pasado atacó al Barça por Negreira | prefiltro 6/10
+- Mundo Deportivo | Ya hay fecha para la Asamblea Ordinaria y Extraordinaria de la Liga F | prefiltro 6/10
+- Mundo Deportivo | 4-0: El Lens huye del precipicio | prefiltro 6/10
+- Mundo Deportivo | Claudia Osorio, soldado: "Tienes que tener fortaleza mental y ser consciente de que vas a pasar tiempo fuera" | prefiltro 6/10
+- Mundo Deportivo | Pogacar y Vollering reinan en los premios de la Gala UCI del ciclismo 2026 | prefiltro 6/10
+- Religión Digital | El Papa muestra su "grave preocupación" por la situación de menores migrantes, y reclama "protección y asisten | prefiltro 6/10
+- Religión Digital | El obispo camerunés Emmanuel Abbo relata en Bilbao el ataque de Boko Haram a su diócesis | prefiltro 6/10
+- Religión Digital | Una semana de avances en la lucha contra la crisis de abusos: Italia, el Vaticano e Irlanda | prefiltro 6/10
+- Religión Digital | El Movimiento Mundial de Trabajadores Cristianos alerta de una "crisis de la dignidad" que debilita especialme | prefiltro 6/10
+- Bundesliga | Maximilian Beier seals dramatic UEFA Champions League comeback win for Borussia Dortmund over Inter Milan | prefiltro 6/10
+- Telemundo Miami (51) | Presidente de Colombia denuncia presunto intento de atentado en su contra que dejó un muerto | prefiltro 6/10
+- … y 2864 más
+### contenido_sexual (10)
 - El País América | El consumo de tranquilizantes y analgésicos opioides bate su récord en España | porn*, porn*
 - Portafolio.co | Sin importar contratos: la Corte dice que pueden retirarse videos íntimos de la web si se cambia de opinión | videos intimos
+- La Opinión | Estudios webcam en Norte de Santander: alertan por explotación sexual y captación de adolescentes | porn*, prostitu*, porn*
+- La Nación Argentina | CFMoto lanzó tres nuevas motos para el mercado argentino por menos de $7 millones | naked
 - Wired | Lovehoney Coupon Offers: 70% Off | lingerie
 - Wired | OpenAI ‘Power Users’ Are Driving Up Water and Energy Use | thirst trap
 - Religión Digital | ¿Evangelizar por internet o por proximidad? | desnud*
 - Religión Digital | Desnudarse para ser en verdad (Adviento III) | desnud*
-- Infobae Colombia | Exrepresentante a la Cámara Modesto Aguilera fue inhabilitado por 15 años tras ser condenado por acto sexual v | revisión IA (destacadas)
-- Mundo Deportivo | El Tribunal Supremo confirma la absolución definitiva de Dani Alves en el caso de agresión sexual | revisión IA (destacadas)
-- El Colombiano | Corte Suprema dio 48 horas a la Fiscalía para entregar a Carlos Caicedo detalles de denuncia por presunto abus | revisión IA (destacadas)
-### fuera_de_interes (45)
+- Espinof | John Leguizamo ataca frontalmente a Elon Musk y su odio hacia 'La Odisea': "Es ridículo. Es un ignorante" | mayores de 18 anos
+- Infobae | Visto para sentencia el juicio contra un hombre por mantener relaciones sexuales consentidas con una menor | relaciones sexuales
+### fuera_de_interes (46)
+- Xataka | Nintendo Switch 2 por menos de 340 euros, relojes Garmin, tablets y más: las mejores ofertas del día de AliExp | ofertas del día
 - El Tiempo Economía | Lotería de Manizales del miércoles 9 de diciembre de 2026: resultado, número ganador y premios del sorteo | lotería
 - El Tiempo Economía | Lotería del Valle del miércoles 9 de diciembre de 2026: resultado, número ganador y premios del sorteo | lotería
 - El Tiempo Economía | Lotería del Meta del miércoles 9 de diciembre de 2026: resultado, número ganador y premios del sorteo | lotería
@@ -199,13 +204,16 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - Caracol Radio | Resultados Lotería del Valle, Manizales, Meta y Baloto HOY 09 de diciembre 2026: último sorteo | lotería
 - Claro Sports | Final de la Liga BetPlay, Atlético Bucaramanga vs Independiente Santa Fe: fechas, horarios y dónde ver en vivo | dónde ver
 - Noticias Caracol | Cuándo es la final Bucaramanga vs Santa Fe, por Liga Betplay II 2026; dónde ver EN VIVO en TV | dónde ver
+- Noticias Caracol | Cuándo es la final Bucaramanga vs Santa Fe, por Liga Betplay II 2026; dónde ver EN VIVO en TV | dónde ver
 - 365Scores | Santa Fe vs Bucaramanga: fechas, dónde ver y cómo llegan a la final de la Liga BetPlay | dónde ver
-- El Tiempo | Santa Fe vs. Medellín, minuto a minuto: Hugo Rodallega sentencia la victoria y la clasificación cardenal a la  | minuto a minuto
 - El Tiempo | Nacional vs. Once Caldas, minuto a minuto: los dos equipos cierran los cuadrangulares semifinales de la Liga B | minuto a minuto
+- El Tiempo | Santa Fe vs. Medellín, minuto a minuto: Hugo Rodallega sentencia la victoria y la clasificación cardenal a la  | minuto a minuto
 - Infobae | Palmeiras vs. Toluca: hora y dónde ver en Colombia el partido de Jhon Arias por la Copa Intercontinental de la | dónde ver
-- Mundo Deportivo | Las 5 mejores ofertas del día en Amazon: -74% en Lefant, Garmin, Skechers y más | ofertas del día
+- Mundo Deportivo | Las 5 mejores ofertas del día en Amazon: -48% en Adidas, Apple, ghd y más | ofertas del día
 - Mundo Deportivo | Las Premier Padel Finals de Barcelona ya están aquí: horarios, partidos y dónde ver gratis el torneo de Maestr | dónde ver
+- Diario Extra | Ver ‘Dragon Ball Super: Beerus’: dónde ver la versión mejorada del anime de Dragon Ball | dónde ver
 - Claro Sports | Final de la Liga BetPlay, Atlético Bucaramanga vs Independiente Santa Fe: fechas, horarios y dónde ver en vivo | dónde ver
+- Noticias Caracol | Cuándo es la final Bucaramanga vs Santa Fe, por Liga Betplay II 2026; dónde ver EN VIVO en TV | dónde ver
 - Noticias Caracol | Cuándo es la final Bucaramanga vs Santa Fe, por Liga Betplay II 2026; dónde ver EN VIVO en TV | dónde ver
 - El Tiempo | Nacional vs. Once Caldas, minuto a minuto: los dos equipos cierran los cuadrangulares semifinales de la Liga B | minuto a minuto
 - El Tiempo | Santa Fe vs. Medellín, minuto a minuto: Hugo Rodallega sentencia la victoria y la clasificación cardenal a la  | minuto a minuto
@@ -215,78 +223,77 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - El Tiempo | Santa Fe vs. Medellín, minuto a minuto: Hugo Rodallega sentencia la victoria y la clasificación cardenal a la  | minuto a minuto
 - 365Scores | Qué canal pasa Chivas vs Monterrey: dónde ver en vivo las semifinales de la Liga MX Femenil | dónde ver
 - Mundo Deportivo | Canal y horario del Rayo Vallecano - Athletic Club de LaLiga EA Sports: dónde ver por TV el partido de Primera | dónde ver
-- Deportes TVC | Real España vs Olimpia EN VIVO, hora, canal y dónde ver las semifinales de Liga Nacional | dónde ver
+- FC Barcelona | ¿Cuándo y dónde ver el Málaga CF | dónde ver
 - Deportes TVC | Alajuelense vs. Saprissa EN VIVO hoy: hora y dónde ver la semifinal de Costa Rica | dónde ver
-- Deportes TVC | PSV vs Atlético de Madrid EN VIVO: hora y dónde ver la Champions | dónde ver
+- 懂球帝 | Hellas Verona vs Avellino en vivo – Dónde ver online y gratis en HD (Serie B de Italia) | All Football | dónde ver
+- 懂球帝 | Empoli vs Südtirol en vivo – Dónde ver online y gratis en HD (Serie B de Italia) | All Football | dónde ver
 - Bolavip | Dónde ver EN VIVO Dortmund vs. Inter por la jornada 6 de la Champions League: TV y streaming online | dónde ver
 - Juanfutbol | Borussia Dortmund vs. Inter: a qué hora y dónde ver el partido por la Champions League | dónde ver
 - beIN SPORTS | Auxerre vs Toulouse EN VIVO: horario y dónde ver el partido de la jornada 14 de la Ligue 1 por beIN SPORTS | dónde ver
 - Caracol Radio | 🔴EN VIVO Arsenal vs Real Madrid por Champions League: siga aquí el minuto a minuto del partido | minuto a minuto
 - El Tiempo | Arsenal vs. Real Madrid: siga el minuto a minuto del partidazo de este miércoles en la Champions League | minuto a minuto
 - Infobae | A qué hora y dónde ver el partido de Champions League entre el Arsenal y el Real Madrid: Mourinho busca lo que | dónde ver
-- 365Scores | Dónde ver Liverpool vs Porto EN VIVO: canales y streaming de la UEFA Champions League | dónde ver
-- 365Scores | Dónde ver Borussia Dortmund vs Inter EN VIVO: canales y streaming de la UEFA Champions League | dónde ver
 - DSports | Arsenal vs. Real Madrid hoy, por la UEFA Champions League: horario, formaciones y cómo ver en vivo | cómo ver en vivo
 - Infobae | A qué hora y dónde ver el partido de Champions League entre el PSV y el Atlético de Madrid: los de Simeone bus | dónde ver
-- El Comercio Perú | ¿Dónde ver transmisión Arsenal vs. Real Madrid por la Champions League 2026? | dónde ver
-- Solobasket | San Antonio Spurs vs Boston Celtics: horario y dónde ver la final de la Copa NBA en TV | dónde ver
-### publicidad (7)
+### publicidad (6)
 - MIT Technology Review | Fraud prevention as a catalyst for growth
+- La Razón | El Consejo de ministros consolida por Real Decreto la publicidad registral telemática
 - Confilegal | El Consejo de Ministros consolida por Real Decreto la publicidad registral telemática
 - La Nación Argentina | De un préstamo familiar a la cima global de la publicidad: la historia del argentino detrás de GUT
 - Investing.com España | Sinclair en la Cumbre TMT de Wells Fargo: publicidad, deuda y cambio
-- Investing.com España | Nexstar en la cumbre TMT de Wells Fargo: la publicidad política compensa la presión
 - Facebook | 🔴🔵 #Publicidad | ¡La tecnología también nos ayuda a prevenir accidentes! 🚦 En Municipalidad de Miraflores, a t
-- Facebook | 🔴🔵 #Publicidad | ¡La tecnología también nos ayuda a prevenir accidentes! 🚦 En Municipalidad de Miraflores, a t
-### sin_tema (593)
+### sin_tema (572)
 - BBC Mundo | El cementerio de elefantes prehistórico que ayuda a entender el comportamiento de los primeros humanos
 - BBC Mundo | "Tememos por nuestra vida": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafrican
 - BBC Mundo | Qué se sabe sobre la muerte a golpes de un chef chino en el metro de Nueva York que conmociona a EE.UU.
 - BBC Mundo | Por qué los españoles se besan tanto en público
 - BBC Mundo | "La autoridad del líder es casi divina, por eso no pueden permitir dioses": las denuncias de persecución contr
 - BBC Mundo | "Nuestros pequeños gestos pueden influir en la vida de los demás y llevarla en una dirección completamente dis
-- France 24 | Qué esconde el “vestido de la venganza” de la princesa Diana, subastado ahora en 7,2 millones de dólares
+- DW Español | El 2027 será "con seguridad" el año más caluroso jamás registrado
 - DW Español | Seúl y Washington reafirman su objetivo de desnuclearizar a Pyongyang
+- DW Español | Director del FBI realizó una visita no anunciada a Moscú
 - La Vanguardia | Muere Ginette Kolinka, la superviviente de Auschwitz que calló medio siglo
-- DW Español | Alemania: preocupación tras la histórica victoria de la AfD
+- DW Español | "Es 1933": preocupación judía por el poder regional de AfD en Alemania
 - DW Español | Merz rechaza volver con AfD a un "nacionalismo estúpido"
 - DW Español | Varios estados alemanes planean examinar prohibición del partido AfD
 - Semana | Spotify prepara una nueva reestructuración: despedirá a cientos de empleados y no descarta más recortes
-- DW Español | Alemania: primer jefe de Gobierno regional de ultraderecha desde 1945
+- DW Español | Murió Frank Miller, "el mejor creador de cómics de todos los tiempos"
 - El País Internacional | Victoria de AfD en Sajonia-Anhalt: no estamos en 1933, pero da miedo
-- El País América | With Alexandria Ocasio-Cortez out of the race, Democratic progressives search for a White House candidate
+- El País América | El mapa de afectos y complicidades artísticas de Bruce Weber
+- El País América | El noviembre más cálido del que se tiene registro encamina a este 2026 hacia un cierre de récord
+- El País América | Cuando el miedo a las etiquetas hace más daño que el diagnóstico: el riesgo de no identificar las altas capaci
+- El País América | El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral
+- El País América | Jensen Huang es una señora ilusa de Granada
+- El País América | El Roto: vivienda
+- El País América | De avanzar a transformar: la ruta hacia la igualdad sustantiva
+- El País América | Vergüenza
+- El País América | Año uno después de Robe: “Lo que más echo de menos es su amistad, su cercanía, su abrazo”
+- El País América | Un balón suspendido entre el gol, la vida y la muerte
+- El País América | ‘Observatorio’: ficción en la España vaciada que mira a las estrellas
+- El País América | Las madres solteras también existen
+- El País América | Sin “pueblos más bonitos de España” en 2027: el reto de gestionar el éxito y evitar la masificación
+- El País América | La transformación de Sienna Miller: los cambios de la actriz que también se notaron en su manera de vestir
+- El País América | Huevos rellenos, la receta ‘vintage’ que vuelve a ser tendencia
+- El País América | Sopa de galets rellenos de ‘pilota’
+- El País América | El Chapo’s shadow hangs over Kate del Castillo 11 years after their encounter
 - El País América | Brasil recorta de 16 a 2 días la decisión para proteger a las mujeres de la violencia machista
-- La Vanguardia | Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes
-- El País América | Elefantes y fuerzas de élite se unen para dar captura a un tigre fugado de un zoo de la India
-- El País América | Aminata Soucko, activista contra la ablación genital: “Mi sobrina no tenía amigas porque era la única de su co
-- El País América | El Roto: autocrítica
-- El País América | Una lectora: “Como dirían Los Planetas: ‘Y ya no he podido dormir, como siempre me pasa”
-- El País América | Viaje literario a Trieste, quizá el lugar de la Tierra más parecido al limbo
-- El País América | Todo al cómic: 10 novelas gráficas de publicación reciente para lectores de entre 8 y 16 años
-- Mundo Deportivo | Leo Messi: "El mundo de Harry Potter siempre ha ocupado un lugar especial en mi familia"
 - El País América | Andrés Rábago, El Roto: “Las canciones pegadizas son como tiras atrapamoscas. Yo tengo la ventaja de que me es
-- El País América | Lomo de cerdo con patatas asadas y salsa ‘oruga’, una receta sencilla para Navidad
-- El País América | Rafael Louzán se asignó un salario a espaldas de la Asamblea del fútbol: 140.000 euros extra que han escapado 
+- El País América | Viaje literario a Trieste, quizá el lugar de la Tierra más parecido al limbo
 - El País América | Por qué jugó Laprovittola con el nombre de Imbécil en la camiseta: “Cada día miles de niños en España cargan c
-- El País América | Two days to cross 1,120 miles of desert: The clock that measures butterfly aging is also a window into their m
-- El País América | Luxury is changing the rules: A piece of history is worth more than a six-figure price tag
-- El País América | La contaminación de los vertederos de ropa en el desierto chileno amenaza con llegar a Bolivia
-- Europa Press | PPE, socialistas y liberales en la Eurocámara renuevan el pacto de coalición y allanan la reelección de Metsol
+- El País América | Aminata Soucko, activista contra la ablación genital: “Mi sobrina no tenía amigas porque era la única de su co
 - Noticias ONU | Los “Zapatos Rojos” de Chauvet representan la ausencia que deja el feminicidio, pero también el amor y la espe
 - Noticias ONU | Recuperar la costa, cuidar la vida: una comunidad de Tabasco se une para proteger su hogar
+- Xataka | Byung-Chul Han, filósofo: "Somos como aquel esclavo que le arrebata el látigo a su amo y se azota a sí mismo"
+- Xataka | Un usuario tenía el SSD de su PC a 80 grados. Acaba de resolver el problema del sobrecalentamiento con un disi
+- Xataka | Asturias inauguró su temporada de esquí el 26 de noviembre. Sus dos estaciones siguen cerradas por falta de ni
+- Xataka | Una transportista que llevaba 24.000 litros de lambrusco descubre que se han contaminado de aceite por una ave
+- Xataka | Action tiene la solución para limpiar en segundos las cenizas de la chimenea de leña o pellets por menos de 20
 - Xataka | El ube latte es la nueva bebida de moda. Los estudios sobre sus propiedades tienen una pega importante
 - Xataka | Durante siglos, hemos pensado que no hay nada más efímero que una mariposa. Sin embargo, no teníamos manera de
 - Xataka | La natalidad se desploma en Londres y sus colegios han entrado en una batalla inesperada: competir por los niñ
 - Xataka | Audi quiere despedir a 20.000 empleados en Alemania y bajar el salario un 20% a los que se queden
-- Xataka | Las mejores ofertas de la promo de Navidad de AliExpress hoy, 9 de diciembre: consolas, relojes Garmin y más c
 - Xataka | Descuento del 56% en los Sonos Ace, unos auriculares muy cómodos y con audio espacial
 - Xataka | Renfe, Iryo y Ouigo ya venden billetes para el AVE a Andalucía el 17 de diciembre. El problema es que nadie sa
-- Xataka | Hoy en Aldi el colchón para el sofá que te hace masajes mientras ves la tele
-- Xataka | Ya en Action la solución barata para encender y apagar las luces de Navidad (o pequeños electrodomésticos) des
-- Xataka | España tenía todo preparado para presentar un submarino que no tiene nadie. Todo menos el acuerdo entre quiene
-- Xataka | Brad Pitt sobre ser actor: "Es muy intenso, trabajamos 14 horas al día durante meses y luego podemos relajarno
-- Xataka | Esta freidora de aire Cosori ha bajado tanto de precio que es perfecta para regalar en Navidad
-- Xataka | El jefe militar de Estados Unidos en el Pacífico lo confirma: China ya ha disparado un arma desde el espacio
 - Infobae Colombia | Hallan cuatro cuerpos incinerados dentro en un vehículo en Caloto, Cauca: comunidad indígena pide presencia de
 - El Tiempo Justicia | Imponen líderes y vigilan comunidades: Defensoría del Pueblo lanza alerta por avance de grupos armados en el p
 - El Tiempo Política | Reencuentro con la esperanza: diez años de memoria, tejidos e ilusiones en Dabeiba, Antioquia
@@ -297,13 +304,12 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - El Espectador | El dechado
 - El Espectador | Mándela a la universidad
 - El Espectador | ¿Dónde están las niñas? ¿Es que no importan?
-- El Espectador | Celebrar la vida y la muerte
 - El Espectador | El siguiente baile
 - El Espectador | El poder que era Asiria
 - El Espectador | Santa Fe vs. Bucaramanga: una final con muchas cuentas pendientes
 - Semana | Super Astro Luna: Número y signo ganadores del miércoles 9 de diciembre de 2026
 - Semana | Mucho cuidado hoy: las estrellas de Walter Mercado lanzan una fuerte advertencia para estos signos este jueves
-- Infobae Colombia | Rigoberto Urán reveló que fue el encargado de que su esposa Michelle Durango se viera bien durante su recupera
+- Semana | Rigoberto Urán mostró cómo ayuda a su esposa, Michelle Durango, tras su accidente en bicicleta: “Hacemos de to
 - Semana | Reconocido cantante de música popular sufrió fuerte accidente de tránsito; así quedó su camioneta
 - Semana | Ojo con la dirección de su carro: estas señales podrían advertirle de fallas mecánicas
 - Semana | Los juegos físicos de PS5 tienen fecha de vencimiento: Sony anuncia cuándo dejará de producirlos
@@ -330,7 +336,11 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - Semana | Prográmese en Cali: así será la edición especial y gratuita del Festival Petronio Álvarez este fin de semana
 - Semana | José Félix Lafaurie abre vieja herida con exministro de Agricultura en medio de turbulencia por Fedegán: “Crón
 - Semana | Así fue como dos caninos antinarcóticos encontraron droga en una curiosa escultura que iba para Holanda
-- Infobae Colombia | Estefanía Borge reveló lo tóxico que fue ‘MasterChef Celebrity’ para su familia: “A mi hija le hicieron bullyi
+- Semana | “Me pusieron de la mala”: Estefanía Borge reveló el calvario que vivió su hija tras su paso por ‘MasterChef Ce
+- Infobae Colombia | Podría un expresidente volver a ser candidato a la Presidencia: esto dice la constitución colombiana
+- Infobae Colombia | Superluna de diciembre será visible en Colombia días antes de Navidad: así podrá observarse
+- Infobae Colombia | Patrullero con 19 años de servicio fue hallado muerto en un CAI de Manizales
+- Infobae Colombia | Resultado Sinuano Noche hoy 9 de diciembre
 - Infobae Colombia | El Cuerpo Oficial de Bomberos de Manizales se capacitó en rescate de alta montaña: “Una formación exigente, en
 - Infobae Colombia | Movilidad en Bogotá del miércoles 9 de diciembre: siniestro vial afectó servicios de TransMilenio y la congest
 - Infobae Colombia | Sebastián Salgado, director de Bienestar Institucional: “Claves para apoyar a su hijo si perdió el año escolar
@@ -347,9 +357,7 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - Infobae Colombia | Creadora de contenido española sorprendió en redes al asegurar que quiere volver a Colombia para ser feliz: “H
 - Infobae Colombia | Karol G lidera el listado de los mejores álbumes latinos de 2026 según Rolling Stone: Colombia suma cuatro art
 - Infobae Colombia | Pollo frito con miel picante: receta crujiente, dulce y fácil de preparar
-- Infobae Colombia | Hermana de Cintia Cossio defendió a la creadora de contenido ante una posible expulsión de ‘La mansión VIP 2’:
-- Infobae Colombia | Cintia Cossio podría ser expulsada de ‘La Mansión VIP 2’ tras ‘mechonear’ a otra participante en medio de una 
-- Infobae Colombia | Susana Gómez, pareja de Maluma, explicó por qué su padre rechazaba su relación con el cantante colombiano: “Ve
+- Caracol Radio | Cargos a exalcalde de Cantagallo, Bolívar, por presuntas irregularidades en contratación ambiental
 - Caracol Radio | ¿Cuáles son los electrodomésticos que más consumen y aumentan el recibo de la luz?
 - Caracol Radio | Los cambios y nuevos diseños que le hicieron al avión presidencial: quedó con un tigre pintado
 - Caracol Radio | Ya son 13 los quemados con pólvora en el Quindío: 11 en Armenia, uno en Montenegro y otro La Tebaida
@@ -377,92 +385,85 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - Caracol Radio | Sindicato del ICBF en Bolívar convocó movilización en Cartagena
 - Caracol Radio | Pólvora habría causado incendio que dejó a familia sin hogar en Lebrija, Santander
 - Caracol Radio | Un disparo accidental acabó con la vida de un hombre en Flor del Campo
-- Caracol Radio | PGN sancionó e inhabilitó por 15 años para ejercer cargos públicos a Modesto Enrique Aguilar
 - Caracol Radio | Luis Miguel reúne a 15.000 personas en la fila virtual para su concierto en Bogotá
 - Caracol Radio | Luis Alberto Posada y su hija Nathaly presentan ‘Mano a Mano’, un álbum en vivo con 16 canciones
 - Caracol Radio | Bancolombia pone en venta casas, apartamentos y locales desde $ 60 millones: este es el catálogo
+- Mundo Deportivo | Messi conquista Barbie Land
+- El Nuevo Siglo | Empresarios presentarán propuesta de un dígito de incremento en el mínimo del 2027
 - El Colombiano | SIC abre investigación a contratos de mantenimiento de radares de El Dorado por presuntas irregularidades
 - Phys.org Arqueología | Nose or no nose? Science finds the answer to what makes effective emoticons
 - Phys.org Arqueología | What 800 years of coastal change can tell us about Britain's future
-- Phys.org Arqueología | Sleep hacks have kept people awake for centuries, global study suggests
-- Phys.org Arqueología | The importance of fly larvae in winemaking
-- Phys.org Arqueología | Federal cuts severely disrupted Great Lakes research and monitoring
-- Phys.org Arqueología | Pollinators increase the yield of nearly 90% of crops, study finds
-- Phys.org Arqueología | Researchers take wild yeast beer from small batches to brewery tanks
-- … y 443 más
-### tema_apagado (13)
-- Procuraduria General de la Nación | Procuraduría instaló primera Mesa Nacional de Seguimiento a la Directiva 012 de 2026 para fortalecer la protec
+- … y 422 más
+### tema_apagado (12)
 - Minuto60 | Procuraduría pidió frenar millonaria licitación en municipio del Caribe: alertan irregularidades
+- Procuraduria General de la Nación | Procuraduría instaló primera Mesa Nacional de Seguimiento a la Directiva 012 de 2026 para fortalecer la protec
 - Caracol Radio | Contraloría alerta retraso en metro de Bogotá: medio billón en riesgo y dudas de operación en 2028
 - Revista Semana | Metro de Bogotá: Contraloría advierte riesgos por más $530.000 millones y retrasos en estaciones clave
-- Caracol Radio | Procuraduría pidió suspender licitación de alumbrado público de Soledad, Atlántico
 - cablenoticias | Metro de Bogotá va en 45 % y no en 84 %: Contraloría emite ocho alertas y ve riesgo de medio billón
+- Caracol Radio | Procuraduría pidió suspender licitación de alumbrado público de Soledad, Atlántico
 - El Original | Procuraduría abre pliego de cargos contra exalcalde
-- El Espectador | Centro Democrático se opone a ampliación de planta de Contraloría: proyecto pierde fuerza
 - Revista Semana | “Los corruptos quieren estar de fiesta”: la advertencia de la Contraloría por falta de planta que vigila el Si
 - Emisora Ondas de Ibagué | ¡Procuraduría pone lupa a Cortolima! Pide cuentas por recuperación de ríos afectados por minería ilegal en Ata
-- El Frente | Procuraduría respalda contribución de valorización para el Anillo Vial Externo
 - Pulzo | La Procuraduría de Colombia fortalece su papel como representante imparcial de los intereses de la sociedad
+- El Frente | Procuraduría respalda contribución de valorización para el Anillo Vial Externo
 - :.Periodicovirtual.com.: | Gesprode en Popayán: venció el último plazo registrado
-### ya_publicada (8)
-- France 24 | América Latina es la región más peligrosa del mundo para los periodistas, según RSF | ver más: historia ya publicada
-- Urban Roosters / FMS (YouTube) | MÉXICO vs VENEZUELA | Desde el banquillo |#FreestyleWorldCup - Fase de Grupos Venezuela | ver más: historia ya publicada
-- Crunchyroll Noticias | SHIROBAKO tendrá película live-action en 2027 | ver más: historia ya publicada
+### ya_publicada (10)
+- Crunchyroll Noticias | SHIROBAKO tendrá película live-action en 2027 | sin novedad
+- ESPN Deportes | Spurs avanza a final de NBA Cup y enfrentará a Celtics | sin novedad
 - El Colombiano | Jaime Luis Lacouture, recordado por la captura de su escolta con dinero y propaganda electoral, renunció como  | ver más: historia ya publicada
+- Crunchyroll Noticias | SHIROBAKO tendrá película live-action en 2027 | ver más: historia ya publicada
 - Federación Colombiana de Fútbol | ¡Hoy juega Colombia! | ver más: historia ya publicada
-- MARCA | Wembanyama mete a los Spurs en la final de la NBA Cup contra los Boston Celtics de Hugo González | ver más: historia ya publicada
+- Urban Roosters / FMS (YouTube) | MÉXICO vs VENEZUELA | Desde el banquillo |#FreestyleWorldCup - Fase de Grupos Venezuela | ver más: historia ya publicada
+- ESPN Deportes | Spurs avanza a final de NBA Cup y enfrentará a Celtics | ver más: historia ya publicada
+- France 24 | América Latina es la región más peligrosa del mundo para los periodistas, según RSF | ver más: historia ya publicada
 - LaRepublica.co | Colombia importaría por lo menos 50% de su demanda de gas iniciando 2027 | ver más: historia ya publicada
 - Futbolred | Atlético Bucaramanga dio el golpe en Cali: venció a América y es finalista de Liga | ver más: historia ya publicada
 
 ## Descartadas LOCALES
-### baja_importancia (256)
+### baja_importancia (380)
 - Minuto30 | La Embajada de EE. UU. rechazó el intento de atentado contra el presidente De la Espriella | prefiltro 6/10
+- El Tiempo | Pico y placa en Medellín para el jueves 10 de diciembre de 2026: restricciones para carros, motos y taxis | prefiltro 6/10
+- Río Noticias (Rionoticiasco) | De La Espriella revela que dron explosivo iba dirigido contra su helicóptero en Pasto, Nariño | prefiltro 6/10
 - Minuto30 | Resultados de chances del miércoles 9 de diciembre de 2026: los números de la jornada de la noche | prefiltro 6/10
 - Minuto30 | Germán Bahamón, de la Federación de Cafeteros, presidirá el Consejo Gremial Nacional | prefiltro 6/10
+- Chica Noticias | Alias ‘Negro Óber’ pide perdón y solicita una segunda oportunidad en carta al presidente De la Espriella | prefiltro 6/10
 - Minuto30 | Un funcionario del IDEAM perdió a su hermana y a su padre en el atentado en Pasto | prefiltro 6/10
 - Infobae Colombia | Atlético Nacional cerró la temporada 2026 con otro empate ante Once Caldas: terminó 2-2 en Medellín | prefiltro 6/10
-- Infobae | EPM suspenderá el agua en sectores de Medellín el 10 de diciembre hasta por 12 horas: horarios y barrios afect | prefiltro 6/10
-- Caracol Radio | La FLIP rechazó el atentado sicarial contra el periodista Organis Cuadrado en Montería | prefiltro 6/10
-- El Meridiano Córdoba | Capturaron a 'la Barranquilla' | prefiltro 6/10
+- El Meridiano Córdoba | Designan coordinadores ponentes para segundo debate de la Ley de Rescate Económico | prefiltro 6/10
 - Minuto30 | Incursión armada en isla Tintipán: sacaron a la fuerza a cinco personas y dos aparecieron muertos | prefiltro 6/10
 - Minuto30 | Identifican al joven de 21 años asesinado a tiros en la variante Caucasia – La Apartada | prefiltro 6/10
-- El Meridiano Sucre | Alcalde de Sincé, Andrés Aldana, anuncia nuevos nombramientos y cambios en su gabinete | prefiltro 6/10
 - El Meridiano Córdoba | Superservicios vigila a Canacol por afectaciones a Cerro Matoso | prefiltro 6/10
-- ELHERALDO.CO | Periodista de Montelíbano fue víctima de un atentado a balazos en Montería | prefiltro 6/10
 - El Meridiano Córdoba | Bombardeo en Valdivia habría dejado entre 10 y 12 integrantes del EGC muertos | prefiltro 6/10
-- El Colombiano Antioquia | En plena Noche de las Velitas, asesinaron a una joven madre en El Carmen de Viboral | prefiltro 6/10
 - Q'hubo Medellín | Macho Viejo, entre los muertos que dejó bombardeo contra el Clan del Golfo | prefiltro 6/10
-- La Razón (Córdoba) | Buenavista y Pueblo Nuevo reportan dos nuevos casos de lesionados por pólvora en Córdoba | prefiltro 6/10
+- El Colombiano Medellín | “Fueron cómplices de los que se robaron a Medellín y se pavonean como candidatos”: Federico Gutiérrez arremete | prefiltro 6/10
 - El Colombiano Antioquia | Más de $10.737 millones en indemnizaciones recibieron 1.006 víctimas del conflicto armado en Antioquia | prefiltro 6/10
 - El Colombiano Antioquia | 195 especies de aves y 187 de plantas: los hallazgos de una expedición científica por el Oriente y el Magdalen | prefiltro 6/10
 - El Colombiano Antioquia | Construirán una nueva vía entre Marinilla y El Peñol por $15 mil millones; primera etapa será de 4 kilómetros | prefiltro 6/10
-- El Colombiano Antioquia | Dañaron el alumbrado en Segovia en plena Noche de las Velitas: le habrían metido mano sin permiso a las redes  | prefiltro 6/10
+- El Colombiano Antioquia | Tenían acceso a las antenas y se habrían robado sus equipos: así operaría ‘Depredadores de la Red’ | prefiltro 6/10
 - El Colombiano Antioquia | Cayó “Teherán”, un temido criminal que ganaba más de 4.000 millones de pesos por rentas ilegales en el Urabá | prefiltro 6/10
+- El Colombiano Antioquia | De película: así fue el operativo para capturar, en Itagüí, a sicarios que iban en una lujosa camioneta | prefiltro 6/10
 - Minuto30 | Indepaz reporta la masacre 115 de 2026: cuatro cuerpos incinerados en un carro en Caloto | prefiltro 6/10
-- ELHERALDO.CO | Desarman a un hombre en el Centro de Montería: la captura se dio en medio de labores de patrullaje urbano | prefiltro 6/10
-- Chica Noticias | Hombre habría aprovechado un descuido para llevarse una botella de licor de un bar | prefiltro 6/10
-- Río Noticias (Rionoticiasco) | ¡Gracias a Dios! Encuentran en una clínica de Montería a joven que era buscado por su familia en Tierralta | prefiltro 6/10
+- Río Noticias (Rionoticiasco) | Mujer habría incendiado su vivienda tras discutir con su pareja y su hijastro en Montería | prefiltro 6/10
 - Chica Noticias | “El miedo divide. La unidad protege”: Hugo Kerguelén se solidariza con De La Espriella tras atentado | prefiltro 6/10
-- Chica Noticias | Comenzaron las excavaciones para construir el Parque Las Lagunas | prefiltro 6/10
 - Chica Noticias | iNO HAY DERECHO! Enfermeras duermen afuera de la Nueva EPS por falta de pago en pleno diciembre | prefiltro 6/10
+- Chica Noticias | Hombre habría aprovechado un descuido para llevarse una botella de licor de un bar | prefiltro 6/10
 - Chica Noticias | “Nos debe unir como país”: Jaime Arizabaleta rechaza atentado contra De La Espriella | prefiltro 6/10
 - Río Noticias (Rionoticiasco) | Comunidad pide ayuda para rescatar una vaca que lleva cinco días en un canal de Villa Melisa | prefiltro 6/10
 - Río Noticias (Rionoticiasco) | «Lo volvió a morder el pueblo»: Petro reaccionó a decisión de De La Espriella sobre el SOAT y el diésel | prefiltro 6/10
-- Río Noticias (Rionoticiasco) | Un muerto y un herido tras explosión en una vivienda de Pasto, Nariño | prefiltro 6/10
-- Infobae | Habló desde una clínica en Medellín el atleta británico que sufrió un accidente de tránsito en Riohacha en med | prefiltro 5/10
+- Caracol Radio | La FLIP rechazó el atentado sicarial contra el periodista Organis Cuadrado en Montería | prefiltro 5/10
+- El Meridiano Córdoba | Capturaron a 'la Barranquilla' | prefiltro 5/10
+- El Meridiano Sucre | Alcalde de Sincé, Andrés Aldana, anuncia nuevos nombramientos y cambios en su gabinete | prefiltro 5/10
 - El Colombiano Antioquia | ¿Cómo armar un pesebre en Navidad? El significado de esta tradición y consejos para hacerlo en casa | prefiltro 5/10
 - Q'hubo Medellín | “Estuvieron con nosotros”: Lesly Mucutuy habló de la travesía en la selva con sus hermanitos | prefiltro 5/10
 - El Colombiano Medellín | Fundación Rockefeller y Eafit se unen para llevar energía a 3,7 millones de colombianos sin electricidad | prefiltro 5/10
+- El Meridiano Córdoba | Centro Democrático le cierra la puerta a la burocracia en la Contraloría | prefiltro 5/10
 - El Meridiano Córdoba | “No la tendrán fácil: estoy preparado para ganar esta guerra”: Presidente De la Espriella | prefiltro 5/10
-- El Meridiano Córdoba | Fortalecen la seguridad en Montería | prefiltro 5/10
-- El Meridiano Córdoba | Cifra de lesionados con pólvora disminuyó | prefiltro 5/10
-- El Meridiano Córdoba | Fiscalía desmanteló red delincencial | prefiltro 5/10
+- El Meridiano Sucre | El senador José Macea, plantea ajustes al proyecto de Ley de Competitividad en el Congreso | prefiltro 5/10
 - El Meridiano Sucre | Lo hallaron muerto en zona rural de Tolú, tenía impactos de bala | prefiltro 5/10
 - Q'hubo Medellín | ¡Qué guayabo! Medellín perdió y se quedó por fuera de la final | prefiltro 5/10
-- El Colombiano Medellín | Video | Ella es Lupe, la perrita que quedó en silla de ruedas por huir de la pólvora en Medellín | prefiltro 5/10
-- El Colombiano Medellín | ¿No tiene plan de diciembre? Así son los recorridos guiados para disfrutar Navidad en el Centro de Medellín | prefiltro 5/10
 - El Colombiano Medellín | Entre la basura, recolectores de Emvarias encontraron un cadáver envuelto en sábanas en Villa Café, Medellín | prefiltro 5/10
 - El Colombiano Antioquia | Luz verde a megaobra vial de $2,2 billones que unirá a El Santuario, Guatapé y San Roque: se pagaría mediante  | prefiltro 5/10
+- El Colombiano Antioquia | Dañaron el alumbrado en Segovia en plena Noche de las Velitas: le habrían metido mano sin permiso a las redes  | prefiltro 5/10
 - El Colombiano Antioquia | Al personal de la salud del Manuel Uribe Ángel, de Envigado, le deben hasta seis meses de salario: esto respon | prefiltro 5/10
 - El Colombiano Antioquia | La movida política: el factor Aníbal Gaviria pone al Centro Democrático en un dilema frente a Creemos rumbo a  | prefiltro 5/10
 - El Colombiano Antioquia | Top 10 de las multas en Antioquia: más de 2,1 millones de conductores fueron sancionados por el Soat en la últ | prefiltro 5/10
@@ -470,10 +471,11 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - Minuto30 | «Nunca den al Medellín por vivo»: así se burlaron las redes del DIM | prefiltro 5/10
 - Minuto30 | Video: ladrón robó el cableado eléctrico en el centro de Armenia y provocó chispas | prefiltro 5/10
 - Minuto30 | 🚨 ATENCIÓN | El representante a la Cámara, Luis Guillermo Patiño como ponente, logra aprobación en Comisión Se | prefiltro 5/10
+- ELHERALDO.CO | Desarman a un hombre en el Centro de Montería: la captura se dio en medio de labores de patrullaje urbano | prefiltro 5/10
+- Río Noticias (Rionoticiasco) | ¡Gracias a Dios! Encuentran en una clínica de Montería a joven que era buscado por su familia en Tierralta | prefiltro 5/10
 - Chica Noticias | ¡Montería vuelve a navegar! Businú comenzará a operar este viernes | prefiltro 5/10
-- Telemedellín | Más de 3.200 jóvenes se graduaron de Parceros, el programa que los aleja de la violencia en Medellín | prefiltro 5/10
+- Chica Noticias | Comenzaron las excavaciones para construir el Parque Las Lagunas | prefiltro 5/10
 - Caracol Radio | Medellín será epicentro de innovación energética tras acuerdo con la Fundación Rockefeller | prefiltro 5/10
-- Telemedellín | Velitas en Medellín: 26 capturados y media tonelada de pólvora incautada | prefiltro 5/10
 - Chica Noticias | ¡PALABRA DEL DÍA, DIOS TE HABLA HOY! | prefiltro 5/10
 - Chica Noticias | Gobernador invita a vivir el duelo entre Vaqueros y Toros | prefiltro 5/10
 - Chica Noticias | CVS transforma hogares rurales con la entrega de 125 estufas ecoeficientes | prefiltro 5/10
@@ -485,56 +487,61 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - Chica Noticias | Hoy juega Vaqueros en casa, la boletería está disponible desde las 5:00 p. m. en el estadio 18 de Junio | prefiltro 5/10
 - Chica Noticias | Ministro de Agricultura, Indalecio Dangond denuncia presuntas irregularidades en el software del ICA: “Nadie p | prefiltro 5/10
 - Río Noticias (Rionoticiasco) | Ministerio de Educación cuestiona proceso electoral de egresados en la Universidad de Córdoba y estudia nuevas | prefiltro 5/10
-- Valora Analitik | Wake Medellín reunirá a dos referentes de la gastronomía latinoamericana en una cena exclusiva de ocho tiempos | prefiltro 4/10
-- Q'hubo Medellín | ¡Qué baldado de agua fría! Real Cartagena ascendió y dejó a Envigado | prefiltro 4/10
-- El Meridiano Córdoba | Centro Democrático le cierra la puerta a la burocracia en la Contraloría | prefiltro 4/10
-- El Meridiano Córdoba | La Procuraduría cambia de enfoque: ahora apuesta por prevenir antes que sancionar | prefiltro 4/10
+- Río Noticias (Rionoticiasco) | Un muerto y un herido tras explosión en una vivienda de Pasto, Nariño | prefiltro 5/10
+- Infobae | EPM suspenderá el agua en sectores de Medellín el 10 de diciembre hasta por 12 horas: horarios y barrios afect | prefiltro 4/10
+- Infobae | Habló desde una clínica en Medellín el atleta británico que sufrió un accidente de tránsito en Riohacha en med | prefiltro 4/10
 - Noticias Caracol | ¿Cómo quedan los cupos a Libertadores y Sudamericana, a falta de la final Santa Fe vs Bucaramanga? | prefiltro 4/10
 - El Meridiano Córdoba | 'La mala hora' del Pacto Histórico, otra imputación | prefiltro 4/10
 - El Meridiano Córdoba | 'Pata de Palo' directo a La Picota | prefiltro 4/10
+- El Meridiano Córdoba | Otro 'invento' de Petro que está en el limbo | prefiltro 4/10
 - El Meridiano Córdoba | Golpe al Egc, capturaron a cinco | prefiltro 4/10
 - El Meridiano Córdoba | Entre los muertos estaría el sucesor de 'Primo Gay' | prefiltro 4/10
 - El Meridiano Córdoba | Egresada de Unicórdoba entre los 50 mejores maestros del Global Teacher Prize 2027 | prefiltro 4/10
-- El Meridiano Córdoba | Perdió la vida producto de accidente | prefiltro 4/10
-- El Meridiano Córdoba | Susto en Noche de Velitas | prefiltro 4/10
+- El Meridiano Córdoba | Fortalecen la seguridad en Montería | prefiltro 4/10
+- El Meridiano Córdoba | Cifra de lesionados con pólvora disminuyó | prefiltro 4/10
+- El Meridiano Córdoba | Fiscalía desmanteló red delincencial | prefiltro 4/10
 - El Meridiano Córdoba | De la Espriella condena as3sin4t0 de patrullero en Riohacha | prefiltro 4/10
 - El Meridiano Córdoba | Sepúlveda le gana primer pulso a Doria | prefiltro 4/10
-- El Meridiano Sucre | El senador José Macea, plantea ajustes al proyecto de Ley de Competitividad en el Congreso | prefiltro 4/10
+- El Meridiano Sucre | Luisa Núñez prendió el 'ventilador' en el caso del bilingüismo de Majagual | prefiltro 4/10
+- El Meridiano Sucre | ANT ofrece hasta 750 millones de pesos a campesinos de Sucre para proyectos productivos | prefiltro 4/10
+- El Meridiano Sucre | Asamblea da primer paso para extender hasta 2027 la titulación gratuita de predios | prefiltro 4/10
 - El Meridiano Sucre | Los balazos fueron mortales: lo mataron en el parque Simón Bolívar de Sampués | prefiltro 4/10
 - El Meridiano Sucre | Lo atacaron con arma de fuego en Aguas Negras corregimiento de San Onofre | prefiltro 4/10
 - El Meridiano Sucre | Joven que se accidentó en San Marcos estuvo batallando tres meses con la muerte | prefiltro 4/10
 - El Meridiano Sucre | Identifican a joven hallado muerto a un lado de la vía | prefiltro 4/10
 - El Meridiano Sucre | Ataque con arma de fuego dejó una persona muerta y otra herida | prefiltro 4/10
-- El Colombiano Medellín | De Provenza a Boston: el fiestón que armaron Maluma, Feid, Ryan Castro y otros artistas la Noche de Velitas en | prefiltro 4/10
-- Q'hubo Medellín | Trabajadores de Emvarias hallaron un cadáver en la basura en Belén | prefiltro 4/10
+- La Razón (Córdoba) | Buenavista y Pueblo Nuevo reportan dos nuevos casos de lesionados por pólvora en Córdoba | prefiltro 4/10
+- El Colombiano Medellín | Video | Ella es Lupe, la perrita que quedó en silla de ruedas por huir de la pólvora en Medellín | prefiltro 4/10
+- El Colombiano Medellín | ¿No tiene plan de diciembre? Así son los recorridos guiados para disfrutar Navidad en el Centro de Medellín | prefiltro 4/10
 - El Colombiano Medellín | ¿Viviría en 6 metros cuadrados por $490.000? Así están los precios de los microapartamentos en Medellín | prefiltro 4/10
 - El Colombiano Antioquia | Papá de secretaria del Concejo de Cocorná murió quemado mientras desyerbaba un monte | prefiltro 4/10
 - Minuto30 | La alianza Clan del Golfo–«Calarcá» que desplazó a 500 campesinos en Yarumal | prefiltro 4/10
-- Minuto30 | Misterio en Candelaria: hallaron sin vida en un parque a una joven que volvió de España | prefiltro 4/10
 - LA RAZÓN.CO | Cierre nocturno de la avenida Primera en Montería terminará el 1° de enero | prefiltro 4/10
-- Caracol Radio | Capturan a cinco presuntos extorsionistas en Córdoba: habrían intimidado a más de 700 personas | prefiltro 4/10
 - LA RAZÓN.CO | “Hicieron una señal de pare y como no nos detuvimos empezaron a disparar”: Organis Cuadrado tras ataque en Mon | prefiltro 4/10
-- Chica Noticias | Lorica fortalece la seguridad, Alcaldía entregó camioneta nueva a la Fiscalía y el CTI | prefiltro 4/10
-- NotiPregonar | Policía refuerza prevención de violencia de género en Montería | prefiltro 4/10
-- Alerta | Temporada seca en Córdoba: autoridades piden ahorrar energía para evitar racionamientos | prefiltro 4/10
+- Caracol Radio | Capturan a cinco presuntos extorsionistas en Córdoba: habrían intimidado a más de 700 personas | prefiltro 4/10
 - ESPN Colombia | Santa Fe 2-0 Ind. Medellín (9 de Dic., 2026) Estadísticas del equipo | prefiltro 4/10
-- Bogota.gov.co | Hay desvíos de rutas TransMiZonales por el partido Santa Fe vs. Medellín en El Campín hoy 9 de diciembre | prefiltro 4/10
 - Telemedellín | ¡Es hoy! La Caravana Navideña de Coca-Cola estará en Medellín: este es el recorrido | prefiltro 4/10
+- Telemedellín | Más de 3.200 jóvenes se graduaron de Parceros, el programa que los aleja de la violencia en Medellín | prefiltro 4/10
 - El Tiempo | Forzando una economía de guerra | prefiltro 4/10
+- Telemedellín | Velitas en Medellín: 26 capturados y media tonelada de pólvora incautada | prefiltro 4/10
 - Chica Noticias | ¡HUELE A REINA! ¿Será la próxima Señorita Córdoba? | prefiltro 4/10
-- El Tiempo | Vicepresidente José Manuel Restrepo anuncia 1.500 becas para aprender inglés con inteligencia artificial en Me | prefiltro 4/10
+- Infobae | Gobierno de Abelardo de la Espriella anunció más de mil becas para aprender inglés con inteligencia artificial | prefiltro 4/10
 - Infobae | Rodallega sentencia al Medellín y lleva a Santa Fe a la final de la liga colombiana | prefiltro 4/10
 - Caracol Radio | A cuatro se eleva la cifra de quemados por pólvora en Córdoba: no hay reportes de menores de edad | prefiltro 3/10
+- Valora Analitik | Wake Medellín reunirá a dos referentes de la gastronomía latinoamericana en una cena exclusiva de ocho tiempos | prefiltro 3/10
 - Valora Analitik | Un viaje al corazón de la navidad: la apuesta del centro comercial Santafé Medellín para la temporada | prefiltro 3/10
 - Valora Analitik | Santafé Medellín transforma plazoleta de comidas Mundo Gastronómico con inversión cercana a los $10.300 | prefiltro 3/10
+- El Meridiano Córdoba | La Procuraduría cambia de enfoque: ahora apuesta por prevenir antes que sancionar | prefiltro 3/10
 - El Meridiano Córdoba | La Selección Colombia espera rivales | prefiltro 3/10
-- El Meridiano Córdoba | Otro 'invento' de Petro que está en el limbo | prefiltro 3/10
+- Noticias Caracol | Juan Fernando Quintero; "en lo personal me siento con energía, quiero ser campeón con Medellín" | prefiltro 3/10
 - El Meridiano Córdoba | Alcalde de Ayapel se pasó por la 'faja' a la Procuraduría | prefiltro 3/10
 - El Meridiano Córdoba | Con dron atentaron contra el Presidente | prefiltro 3/10
 - El Meridiano Córdoba | Exfiscal deberá responder ante justicia por dos delitos | prefiltro 3/10
 - El Meridiano Córdoba | Inició la concertación del mínimo | prefiltro 3/10
 - El Meridiano Córdoba | Tendría injerencia en Córdoba | prefiltro 3/10
 - El Meridiano Córdoba | Seis meses sin pagarles a las trabajadoras del PIC en Puerto Libertador | prefiltro 3/10
+- El Meridiano Córdoba | Perdió la vida producto de accidente | prefiltro 3/10
+- El Meridiano Córdoba | Susto en Noche de Velitas | prefiltro 3/10
 - El Meridiano Córdoba | Juan Fidel Bertel asumió como nuevo gerente del Hospital Local de Montelíbano | prefiltro 3/10
 - El Meridiano Córdoba | Concejo de Montelíbano, en deuda con sus trabajadores | prefiltro 3/10
 - El Meridiano Córdoba | Feid y Silvestre presentan 'Florexer' | prefiltro 3/10
@@ -545,9 +552,6 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - El Meridiano Córdoba | Vaqueros y Toros se citan en el diamante | prefiltro 3/10
 - El Meridiano Córdoba | Vinculan a Emiratos Árabes con casos de reclutamiento | prefiltro 3/10
 - El Meridiano Córdoba | Córdoba y Sucre se destacan en subastas | prefiltro 3/10
-- El Meridiano Sucre | Luisa Núñez prendió el 'ventilador' en el caso del bilingüismo de Majagual | prefiltro 3/10
-- El Meridiano Sucre | ANT ofrece hasta 750 millones de pesos a campesinos de Sucre para proyectos productivos | prefiltro 3/10
-- El Meridiano Sucre | Asamblea da primer paso para extender hasta 2027 la titulación gratuita de predios | prefiltro 3/10
 - El Meridiano Sucre | Directora de la ANT, Lina María Garrido, anunció convocatoria para campesinos de Sucre | prefiltro 3/10
 - El Meridiano Sucre | Fonseca encabezará el Megaconcierto del 20 de Enero en Sincelejo | prefiltro 3/10
 - El Meridiano | Sincelejo, de la banca local a la dependencia fiscal | prefiltro 3/10
@@ -555,19 +559,20 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - El Meridiano | Enredándonos con la Inteligencia Artificial (IA) | prefiltro 3/10
 - El Meridiano | Las transferencias pueden esperar | prefiltro 3/10
 - El Meridiano | Granero San Martín, Buenavista no se olvida | prefiltro 3/10
-- El Meridiano | Gracias a la vida | prefiltro 3/10
-- Q'hubo Medellín | ¡No descuide su cuponera! Mire los premios de la Marranoteca | prefiltro 3/10
-- Q'hubo Medellín | ¿Viaja en diciembre? Ojo, los ladrones se alborotan y así debe actuar | prefiltro 3/10
-- Q'hubo Medellín | ¡Aproveche! Hay jornada gratuita de salud oral para menores de 17 años | prefiltro 3/10
-- Q'hubo Medellín | Murió señalado ladrón que fue agredido a batazos en Carpinelo | prefiltro 3/10
-- Q'hubo Medellín | ¡Qué reencuentro! Soda Stereo Ecos sonará en Medellín tras 31 años | prefiltro 3/10
-- Q'hubo Medellín | Luis Miguel sí calentará Colombia: fecha, lugar y precios de la boletería para ver al Sol | prefiltro 3/10
-- Q'hubo Medellín | ¡Es todo o nada! Hoy el Rojo va por el paso a la final de la Liga | prefiltro 3/10
 - Q'hubo Medellín | “No me intimidan”: De la Espriella denunció supuesto atentado en su contra | prefiltro 3/10
 - Q'hubo Medellín | Taxista fue apuñalado por pareja que pidió ser llevada a La Avanzada | prefiltro 3/10
 - Q'hubo Medellín | “Ricky” se lo metió en el bolsillo: Ryan Castro lideró en los temazos favoritos de Obama | prefiltro 3/10
-- … y 106 más
-### fuera_de_interes (17)
+- Q'hubo Medellín | A Messi lo convirtieron en Ken y esto cuesta su figura de colección | prefiltro 3/10
+- Q'hubo Medellín | ¡Qué final tan amargo! Nacional empató y cerró el año sin títulos | prefiltro 3/10
+- El Colombiano Medellín | Más de 70.000 personas se benefician con la modernización de acueductos rurales en Medellín | prefiltro 3/10
+- El Colombiano Antioquia | La Escombrera de Medellín, en vilo por el recorte de $170.000 millones a la JEP: habla su presidente, Danilo R | prefiltro 3/10
+- ELHERALDO.CO | Entregan kits pedagógicos a 300 niños del programa ‘Bilingüismo para la Paz’ en Montería | prefiltro 3/10
+- río noticias | E.S.E. VidaSinú tendrá jornada de vacunación navideña este sábado 12 de diciembre en Montería | prefiltro 3/10
+- Chica Noticias | - Chicanoticias Noticias Líder en Montería, Córdoba y Colombia | prefiltro 3/10
+- Alerta | Temporada seca en Córdoba: autoridades piden ahorrar energía para evitar racionamientos | prefiltro 3/10
+- Chica Noticias | Velas encendidas habrían provocado emergencia en el edificio Portal de Alamedas | prefiltro 3/10
+- … y 230 más
+### fuera_de_interes (16)
 - Q'hubo Medellín | ¿Nuevo millonario? Revise los resultados de las loterías de este 8 de diciembre | lotería
 - Minuto30 | Resultados de la Lotería del Valle: sorteo 4878 del 9 de diciembre de 2026 | lotería
 - Minuto30 | Resultados de la Lotería de Manizales: sorteo 4985 del 9 de diciembre de 2026 | lotería
@@ -577,14 +582,12 @@ Página: 220 KB (+ 227 KB de 'Ver más') · 26 destacadas + 248 en 'Ver más' ·
 - Win Sports | Santa Fe vs. Medellín: horario y dónde ver EN VIVO (fecha 6 grupo B) | dónde ver
 - Noticias Caracol | ¿A qué hora juega EN VIVO HOY Santa Fe vs Medellín, por la fecha 6 del grupo A, en cuadrangulares? | a qué hora juega
 - Colombia.com | Hora y dónde ver: Santa Fe recibe al Medellín, por el segundo cupo a la final | dónde ver
-- Bolavip México | Dónde ver EN VIVO Independiente Santa Fé vs. Independiente Medellín por la Liga BetPlay Dimayor: TV y strea... | dónde ver
 - El Nuevo Siglo | EN VIVO: Independiente Medellín y Santa Fe: siga aquí el minuto a minuto | minuto a minuto
-- Caracol Radio | 🔴 Santa Fe vs Medellín en vivo, fecha 6 de cuadrangulares 2026-2: transmisión y minuto a minuto | minuto a minuto
+- Bolavip México | Dónde ver EN VIVO Independiente Santa Fé vs. Independiente Medellín por la Liga BetPlay Dimayor: TV y strea... | dónde ver
 - El Comercio Perú | Santa Fe vs. Medellín en vivo: a qué hora juegan y dónde ver el partido por Liga BetPlay | dónde ver
+- Caracol Radio | 🔴 Santa Fe vs Medellín en vivo, fecha 6 de cuadrangulares 2026-2: transmisión y minuto a minuto | minuto a minuto
 - Noticias Caracol | 🔴 Santa Fe vs Medellín, EN VIVO HOY; minuto a minuto del partido de cuadrangulares de Liga BetPlay | minuto a minuto
-- El Nuevo Siglo | Santa Fe vs. Medellín: hora y dónde ver el partido de cuadrangulares | dónde ver
 - Futbolred | Santa Fe vs. Medellín: hora, dónde ver EN VIVO y qué necesitan para clasificar a la final | dónde ver
-- Radioacktiva.com | Hora y dónde ver en VIVO HOY Santa Fe vs. Independiente Medellín por un cupo a la final | dónde ver
-### ya_publicada (2)
+- El Nuevo Siglo | Santa Fe vs. Medellín: hora y dónde ver el partido de cuadrangulares | dónde ver
+### ya_publicada (1)
 - Q'hubo Medellín | Macho Viejo, entre los muertos que dejó bombardeo contra el Clan del Golfo | ver más: historia ya publicada
-- Q'hubo Medellín | Un muerto, 3 quemados y 26 capturados: lo que dejó la Noche de Velitas en el Aburrá | ver más: historia ya publicada
